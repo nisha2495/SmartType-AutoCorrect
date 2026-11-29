@@ -1,0 +1,2 @@
+# No external libraries needed
+# Only Python built-in Tkinter is used
